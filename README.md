@@ -44,7 +44,7 @@ This project simulates a spacecraft sensor node that reads analog sensors via AD
 
 ### Firmware
 
-1. Open `Firmware/ADC_Sensor_Interface/ADC_Sensor_Interface.ino` in Arduino IDE
+1. Open `Firmware/ADC_Sensor_Interface.ino` in Arduino IDE (it will offer to move the sketch into a folder of the same name; accept)
 2. Select Board: Arduino Uno
 3. Compile (Verify)
 4. Export compiled binary for Proteus
@@ -52,7 +52,7 @@ This project simulates a spacecraft sensor node that reads analog sensors via AD
 ## Telemetry Output Format
 
 ```
-=== SATELLITE TELEMETRY NODE (ATMEGA329P) ===
+=== SATELLITE TELEMETRY NODE (ATMEGA328P) ===
 PKT_ID | TIME(ms) | TEMP(C) | BUS_VOLT(V) | ADC0 | ADC1
 0      | 1023     | 25.39   | 2.50        | 520  | 512
 ```
@@ -81,3 +81,7 @@ University of Bremen, Germany
 
 *Project Date: November 2026*  
 *Tools: Proteus 8 Professional, Arduino IDE*
+
+## License
+
+MIT, see [LICENSE](LICENSE).

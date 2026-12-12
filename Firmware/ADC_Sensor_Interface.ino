@@ -4,7 +4,7 @@ unsigned long packetID = 0;
 
 void setup() {
   Serial.begin(9600);
-  Serial.println("=== SATELLITE TELEMETRY NODE (ATMEGA329P) ===");
+  Serial.println("=== SATELLITE TELEMETRY NODE (ATMEGA328P) ===");
   Serial.println("PKT_ID | TIME(ms) | TEMP(C) | BUS_VOLT(V) | ADC0 | ADC1");
 }
 

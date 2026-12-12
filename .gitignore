@@ -1,0 +1,7 @@
+# Proteus backups and Arduino build output
+*.pdsbak
+*.workspace
+Last Loaded *.pdsbak
+build/
+*.hex
+*.elf
