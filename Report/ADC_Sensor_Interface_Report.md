@@ -96,7 +96,7 @@ unsigned long packetID = 0;
 
 void setup() {
   Serial.begin(9600);
-  Serial.println("=== SATELLITE TELEMETRY NODE (ATMEGA329P) ===");
+  Serial.println("=== SATELLITE TELEMETRY NODE (ATMEGA328P) ===");
   Serial.println("PKT_ID | TIME(ms) | TEMP(C) | BUS_VOLT(V) | ADC0 | ADC1");
 }
 
@@ -165,7 +165,7 @@ Bus Voltage = ADC × 5.0 / 1024.0
 ### 6.1 Telemetry Output
 
 ```
-=== SATELLITE TELEMETRY NODE (ATMEGA329P) ===
+=== SATELLITE TELEMETRY NODE (ATMEGA328P) ===
 PKT_ID | TIME(ms) | TEMP(C) | BUS_VOLT(V) | ADC0 | ADC1
 0      | 1023     | 25.39   | 2.50        | 520  | 512
 1      | 2047     | 25.49   | 2.51        | 522  | 514
